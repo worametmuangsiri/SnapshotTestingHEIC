@@ -8,6 +8,7 @@ let package = Package(
     name: "SnapshotTestingHEIC",
     platforms: [
         .iOS(.v16),
+        .macOS("14"),
     ],
     products: [
         .library(
